@@ -1,0 +1,37 @@
+Wk 6
+Guest: Dr. Iza Romanowska
+Digital archaeologists focus on simulation, computation, and data science.
+Specializes in Agent-Based Modeling 
+Simulating how individuals actions shape societies
+Ancient Palmyra Project
+COVID-19 Simulations
+Uses ABM to study how errors affect results.
+Many archaeologists resist data-driven work, preferring traditional writing and interpretation.
+Lack of data literacy
+Scholars with computational skills are often dismissed as “technicians,” not theorists.
+Funding is shifting toward STEM and data-heavy projects.
+A “grand revolution” in the humanities
+Students learning digital archaeology now will lead this transformation.
+Reading Notes
+1. “Connecting the Dots: Towards Archaeological Network Analysis”
+Archaeologists use networks as metaphors, but often not as analytical tools.
+Network analysis maps relationships between sites, people, and artifacts.
+Nodes = things (sites, objects, people)
+Edges = their connections.
+Hidden structures in trade, communication, or movement.
+2. “Social Network Analysis in Archaeology”
+Reviews how network analysis has evolved in archaeology.
+Studies how people and communities connected and shared ideas.
+Example: pottery exchange networks in the U.S. Southwest.
+Challenges: incomplete data, time changes, defining connections.
+3. “Agent-Based Modeling for Archaeologists: Part 1”
+Explains ABM: simulating many “agents” (people, households) to see how small behaviors form larger patterns.
+Useful for testing ideas about trade, migration, and cooperation.
+Shows how simple rules can produce complex, realistic results.
+Advocates for ABM as a normal tool in archaeology, not just for specialists.
+4. “Relationship Prediction in a Knowledge Graph Embedding Model of the Illicit Antiquities Trade”
+Uses AI and knowledge graphs to study the illegal antiquities trade.
+Models connections between artifacts, dealers, and locations.
+Machine learning predicts hidden or missing links (e.g., smuggling networks).
+Combines archaeology and data science for heritage protection.
+Demonstrates how computational tools can address real ethical and social issues.
